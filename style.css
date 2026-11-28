@@ -1,0 +1,68 @@
+
+/* External CSS */
+
+body {
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: gold;
+    font-size: 35px;
+}
+
+h2 {
+    color: gold;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+img {
+    border: 3px solid gold;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+a {
+    color: gold;
+    text-decoration: none;
+}
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #222222;
+}
+
+caption {
+    color: gold;
+    font-size: 20px;
+    padding: 10px;
+}
+
+th, td {
+    border: 2px solid gold;
+    padding: 12px;
+}
+
+th {
+    background-color: #b8860b;
+    color: black;
+}
+
+tr:hover {
+    background-color: #444444;
+}
